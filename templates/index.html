@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WandataTech-X | ATS Keyword Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Exo+2:ital,wght@0,300;0,400;0,600;0,800;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+
+  <!-- Particle Canvas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Grid overlay -->
+  <div class="grid-overlay"></div>
+
+  <!-- ── HEADER ── -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo-lockup">
+        <img src="/static/images/logo.png" alt="WandataTech-X Logo" class="logo-img" />
+        <div class="logo-text">
+          <span class="brand-name">WandataTech<span class="brand-x">-X</span></span>
+          <span class="brand-tagline">ATS Intelligence Engine</span>
+        </div>
+      </div>
+      <nav class="header-nav">
+        <a href="#analyzer" class="nav-link">Analyzer</a>
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="#" class="nav-cta">Get Started →</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        AI-Powered ATS Optimization
+      </div>
+      <h1 class="hero-title">
+        Beat the<br />
+        <span class="hero-title-accent">ATS Algorithm</span><br />
+        Get Hired Faster
+      </h1>
+      <p class="hero-sub">
+        Paste any job description. Our engine extracts the exact keywords recruiters and 
+        ATS systems scan for — ranked by priority, categorized by domain.
+      </p>
+      <div class="hero-stats">
+        <div class="stat-pill">
+          <span class="stat-num">95%</span>
+          <span class="stat-label">ATS Pass Rate</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-num">3x</span>
+          <span class="stat-label">More Interviews</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-num">40+</span>
+          <span class="stat-label">Keywords Found</span>
+        </div>
+      </div>
+      <a href="#analyzer" class="hero-cta-btn">
+        <span>Analyze Now</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </a>
+    </div>
+    <div class="hero-visual">
+      <div class="visual-ring ring-1"></div>
+      <div class="visual-ring ring-2"></div>
+      <div class="visual-ring ring-3"></div>
+      <div class="visual-center">
+        <img src="/static/images/logo.png" alt="Logo" class="visual-logo" />
+      </div>
+      <div class="floating-keyword fk-1">Machine Learning</div>
+      <div class="floating-keyword fk-2">Python</div>
+      <div class="floating-keyword fk-3">AWS</div>
+      <div class="floating-keyword fk-4">Agile</div>
+      <div class="floating-keyword fk-5">Docker</div>
+    </div>
+  </section>
+
+  <!-- ── HOW IT WORKS ── -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="section-inner">
+      <div class="section-label">Process</div>
+      <h2 class="section-title">How It Works</h2>
+      <div class="steps-grid">
+        <div class="step-card" data-step="01">
+          <div class="step-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+            </svg>
+          </div>
+          <h3>Paste Job Description</h3>
+          <p>Enter the job title and paste the full job description from any job portal.</p>
+        </div>
+        <div class="step-card" data-step="02">
+          <div class="step-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+          </div>
+          <h3>AI Keyword Analysis</h3>
+          <p>Our engine scans for technical skills, tools, methodologies and domain keywords.</p>
+        </div>
+        <div class="step-card" data-step="03">
+          <div class="step-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </div>
+          <h3>Priority Ranking</h3>
+          <p>Keywords are ranked by frequency and impact — high, medium, and low priority.</p>
+        </div>
+        <div class="step-card" data-step="04">
+          <div class="step-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+          </div>
+          <h3>Optimize Your Resume</h3>
+          <p>Add the suggested keywords naturally into your resume to pass ATS filters.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ANALYZER ── -->
+  <section class="analyzer-section" id="analyzer">
+    <div class="section-inner">
+      <div class="section-label">Tool</div>
+      <h2 class="section-title">ATS Keyword Analyzer</h2>
+      <p class="section-sub">Paste the job description below and we'll extract the most important keywords for your resume.</p>
+
+      <div class="analyzer-layout">
+        <!-- Input Panel -->
+        <div class="input-panel">
+          <div class="panel-header">
+            <span class="panel-label">Job Details Input</span>
+            <div class="panel-indicator"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="job-title">Job Title</label>
+            <input
+              type="text"
+              id="job-title"
+              placeholder="e.g. Senior Data Scientist, Full Stack Developer..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="job-desc">Job Description</label>
+            <textarea
+              id="job-desc"
+              placeholder="Paste the full job description here..."
+              rows="14"
+            ></textarea>
+            <div class="char-count"><span id="char-count">0</span> characters</div>
+          </div>
+
+          <button class="analyze-btn" id="analyze-btn">
+            <span class="btn-text">Analyze Keywords</span>
+            <div class="btn-loader" style="display:none;">
+              <div class="loader-dot"></div>
+              <div class="loader-dot"></div>
+              <div class="loader-dot"></div>
+            </div>
+            <svg class="btn-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </button>
+
+          <div class="example-btns">
+            <span class="example-label">Try an example:</span>
+            <button class="example-btn" data-example="datascience">Data Scientist</button>
+            <button class="example-btn" data-example="fullstack">Full Stack Dev</button>
+            <button class="example-btn" data-example="devops">DevOps Engineer</button>
+          </div>
+        </div>
+
+        <!-- Results Panel -->
+        <div class="results-panel" id="results-panel">
+          <div class="results-empty" id="results-empty">
+            <div class="empty-icon">
+              <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                <line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/>
+              </svg>
+            </div>
+            <p>Your keyword analysis will appear here</p>
+          </div>
+
+          <div class="results-content" id="results-content" style="display:none;">
+            <!-- ATS Score -->
+            <div class="ats-score-card">
+              <div class="ats-score-left">
+                <div class="ats-label">Projected ATS Score Boost</div>
+                <div class="ats-score-val" id="ats-score-val">0%</div>
+                <div class="ats-sublabel">Add these keywords to your resume</div>
+              </div>
+              <div class="ats-score-ring">
+                <svg viewBox="0 0 120 120" width="120" height="120">
+                  <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="10"/>
+                  <circle cx="60" cy="60" r="50" fill="none" stroke="url(#scoreGrad)" stroke-width="10"
+                    stroke-dasharray="314" stroke-dashoffset="314" stroke-linecap="round"
+                    transform="rotate(-90 60 60)" id="score-circle" style="transition: stroke-dashoffset 1.5s ease"/>
+                  <defs>
+                    <linearGradient id="scoreGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#00c6ff"/>
+                      <stop offset="100%" stop-color="#0072ff"/>
+                    </linearGradient>
+                  </defs>
+                  <text x="60" y="55" text-anchor="middle" fill="white" font-size="18" font-weight="700" font-family="Rajdhani" id="score-text">0%</text>
+                  <text x="60" y="72" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="9" font-family="Exo 2">ATS BOOST</text>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Stats Row -->
+            <div class="stats-row">
+              <div class="stat-box">
+                <div class="stat-box-num" id="stat-total">0</div>
+                <div class="stat-box-label">Total Keywords</div>
+              </div>
+              <div class="stat-box high">
+                <div class="stat-box-num" id="stat-high">0</div>
+                <div class="stat-box-label">High Priority</div>
+              </div>
+              <div class="stat-box medium">
+                <div class="stat-box-num" id="stat-medium">0</div>
+                <div class="stat-box-label">Medium Priority</div>
+              </div>
+            </div>
+
+            <!-- Keywords by Category -->
+            <div class="categories-section" id="categories-section"></div>
+
+            <!-- All Keywords List -->
+            <div class="all-keywords-section">
+              <div class="ak-header">
+                <h3>All Keywords (Copy-Ready)</h3>
+                <button class="copy-all-btn" id="copy-all-btn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                  Copy All
+                </button>
+              </div>
+              <div class="keywords-chips" id="keywords-chips"></div>
+            </div>
+
+            <!-- Resume Tips -->
+            <div class="tips-section">
+              <h3>Resume Optimization Tips</h3>
+              <div class="tips-grid">
+                <div class="tip-card">
+                  <div class="tip-icon">💡</div>
+                  <p>Use <strong>high priority</strong> keywords in your summary/objective section for maximum ATS impact.</p>
+                </div>
+                <div class="tip-card">
+                  <div class="tip-icon">📍</div>
+                  <p>Integrate keywords <strong>naturally</strong> into bullet points — avoid keyword stuffing.</p>
+                </div>
+                <div class="tip-card">
+                  <div class="tip-icon">🎯</div>
+                  <p>Match <strong>exact phrasing</strong> from the job description when possible.</p>
+                </div>
+                <div class="tip-card">
+                  <div class="tip-icon">📊</div>
+                  <p>Create a <strong>Skills section</strong> listing all high and medium priority technical keywords.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <img src="/static/images/logo.png" alt="Logo" class="footer-logo-img" />
+        <div>
+          <div class="footer-brand">WandataTech<span>-X</span></div>
+          <div class="footer-tagline">ATS Intelligence Engine</div>
+        </div>
+      </div>
+      <div class="footer-copy">
+        © 2025 WandataTech-X. Built to help you get hired.
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">Copied to clipboard!</div>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>
